@@ -32,7 +32,7 @@ class KeypadViewTest {
 
     with(binding) {
       amount.text = "$0"
-      paparazzi.snapshot(root, "zero dollars")
+      paparazzi.snapshot(root, "zero bucks")
 
       amount.text = "$5.00"
       paparazzi.snapshot(root, "five bucks")
@@ -41,7 +41,7 @@ class KeypadViewTest {
       val darkGrey = paparazzi.context.getColor(R.color.keypadDarkGrey)
       root.setBackgroundColor(darkGrey)
       amount.text = "$1.00"
-      paparazzi.snapshot(root, "grey")
+      paparazzi.snapshot(root, "dark grey")
 
       root.setBackgroundResource(R.color.keypadDarkGrey)
       root.setBackgroundColor(paparazzi.context.getColor(R.color.bolt))
